@@ -1,7 +1,7 @@
 <!-- latest-download:start -->
-## Tải Cam Đóng Hàng mới nhất — v0.1.16
+## Tải Cam Đóng Hàng mới nhất — v0.1.17
 
-[**Tải installer Windows x64 — v0.1.16**](https://github.com/vutiendung23092002/camdonghang-site/releases/download/v0.1.16/CamDongHang-Setup-0.1.16.exe)
+[**Tải installer Windows x64 — v0.1.17**](https://github.com/vutiendung23092002/camdonghang-site/releases/download/v0.1.17/CamDongHang-Setup-0.1.17.exe)
 
 [Bản phát hành mới nhất](https://github.com/vutiendung23092002/camdonghang-site/releases/latest) · [Tất cả phiên bản](https://github.com/vutiendung23092002/camdonghang-site/releases)
 
