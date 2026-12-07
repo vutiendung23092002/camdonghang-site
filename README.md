@@ -1,3 +1,12 @@
+<!-- latest-download:start -->
+## Tải Cam Đóng Hàng mới nhất — v0.1.16
+
+[**Tải installer Windows x64 — v0.1.16**](https://github.com/vutiendung23092002/camdonghang-site/releases/download/v0.1.16/CamDongHang-Setup-0.1.16.exe)
+
+[Bản phát hành mới nhất](https://github.com/vutiendung23092002/camdonghang-site/releases/latest) · [Tất cả phiên bản](https://github.com/vutiendung23092002/camdonghang-site/releases)
+
+<!-- latest-download:end -->
+
 # Cam Dong Hang Landing Site
 
 Deploy all files in this folder to the root of a GitHub Pages repository.
